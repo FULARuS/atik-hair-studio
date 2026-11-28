@@ -50,10 +50,10 @@
 .bkw-sv{min-height:104px;justify-content:space-between}.bkw-n{font:600 13px var(--bk-font-h,inherit);opacity:.5}
 
 .bkw-cal{max-width:560px}
-.bkw-wk,.bkw-days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.bkw-wk,.bkw-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
 .bkw-wk{margin-bottom:8px}.bkw-wk span{text-align:center;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.5}
 .bkw-day{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;aspect-ratio:1/1.05;min-height:54px;border-radius:calc(var(--bk-r) * .8);border:1px solid var(--bk-line);background:var(--bk-card);cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
-.bkw-day b{font:600 19px/1 var(--bk-font-h,inherit)}.bkw-day small{font-size:9.5px;letter-spacing:.05em;text-transform:uppercase;opacity:.65;min-height:11px}
+.bkw-day b{font:600 19px/1 var(--bk-font-h,inherit)}.bkw-day small{font-size:9.5px;letter-spacing:.05em;text-transform:uppercase;opacity:.65;min-height:11px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .bkw-day:hover:not(:disabled){transform:translateY(-3px);border-color:var(--bk-on)}
 .bkw-day.today{border-color:var(--bk-accent)}
 .bkw-day.on{background:var(--bk-on);color:var(--bk-on-ink);border-color:var(--bk-on);box-shadow:0 14px 26px -14px var(--bk-on)}
@@ -94,3 +94,5 @@
 .bkw-go.off{opacity:.35;cursor:not-allowed}
 .bkw-demo{margin:0;padding:12px 24px;font-size:12px;opacity:.55;line-height:1.5;border-top:1px solid var(--bk-line);text-align:center}
 @media(max-width:900px){.bkw-body{grid-template-columns:1fr}.bkw-side{border-left:0;border-top:1px solid var(--bk-line)}.bkw-pane{min-height:0}}
+
+@media(max-width:520px){.bkw-wk,.bkw-days{gap:4px}.bkw-day{min-height:46px;border-radius:10px}.bkw-day b{font-size:16px}.bkw-day small{font-size:8px;letter-spacing:0}.bkw-main{padding:16px}.bkw-slots{grid-template-columns:repeat(auto-fill,minmax(68px,1fr))}.bkw-grid{grid-template-columns:1fr}.bkw-gs{grid-template-columns:1fr 1fr}.bkw-nav{gap:8px}.bkw-b{padding:0 16px}}
